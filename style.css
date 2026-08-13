@@ -1,0 +1,375 @@
+• { 
+Margin: 0; 
+Padding: 0; 
+Box-sizing: border-box; 
+} 
+Html { 
+Scroll-behavior: smooth; 
+} 
+Body { 
+Font-family: Arial, Helvetica, sans-serif; 
+Background: #080808; 
+Color: white; 
+Line-height: 1.6; 
+} 
+/* NAVIGATION */ 
+Header { 
+Position: fixed; 
+Width: 100%; 
+Top: 0; 
+Left: 0; 
+z-index: 1000; 
+background: rgba(8, 8, 8, 0.95); 
+border-bottom: 1px solid #222; 
+} 
+.navbar { 
+Max-width: 1200px; 
+Margin: auto; 
+Padding: 18px 25px; 
+Display: flex; 
+Align-items: center; 
+Justify-content: space-between; 
+} 
+.logo { 
+Font-size: 22px; 
+Font-weight: bold; 
+Letter-spacing: 2px; 
+} 
+.logo span, 
+.footer-logo span { 
+Color: #00e5ff; 
+} 
+.navbar ul { 
+Display: flex; 
+List-style: none; 
+Gap: 30px; 
+} 
+.navbar a { 
+Text-decoration: none; 
+Color: white; 
+Transition: 0.3s; 
+} 
+.navbar a:hover { 
+Color: #00e5ff; 
+} 
+.menu-btn { 
+Display: none; 
+Background: none; 
+Color: white; 
+Border: none; 
+Font-size: 28px; 
+} 
+/* HERO */ 
+.hero { 
+Min-height: 100vh; 
+Max-width: 1200px; 
+Margin: auto; 
+Padding: 130px 25px 80px; 
+Display: flex; 
+Align-items: center; 
+Justify-content: space-between; 
+Gap: 50px; 
+} 
+.hero-text { 
+Max-width: 650px; 
+} 
+.small-title { 
+Color: #00e5ff; 
+Letter-spacing: 4px; 
+Font-weight: bold; 
+} 
+.hero h1 { 
+Font-size: clamp(45px, 7vw, 80px); 
+Line-height: 1.1; 
+Margin: 15px 0; 
+} 
+.hero h1 span { 
+Color: #00e5ff; 
+} 
+.hero h2 { 
+Font-size: 25px; 
+Margin-bottom: 20px; 
+} 
+.hero p { 
+Color: #aaa; 
+Font-size: 18px; 
+Max-width: 600px; 
+} 
+.hero-buttons { 
+Margin-top: 30px; 
+Display: flex; 
+Gap: 15px; 
+Flex-wrap: wrap; 
+} 
+.btn { 
+Display: inline-block; 
+Padding: 13px 25px; 
+Background: #00e5ff; 
+Color: #000; 
+Text-decoration: none; 
+Font-weight: bold; 
+Border-radius: 5px; 
+Transition: 0.3s; 
+} 
+.btn:hover { 
+Transform: translateY(-3px); 
+} 
+.btn.secondary { 
+Background: transparent; 
+Color: white; 
+Border: 1px solid #00e5ff; 
+} 
+/* PROFILE PHOTO */ 
+.profile-container { 
+Width: 350px; 
+Height: 350px; 
+Flex-shrink: 0; 
+} 
+.profile-photo { 
+Width: 100%; 
+Height: 100%; 
+Object-fit: cover; 
+Border-radius: 50%; 
+Border: 5px solid #00e5ff; 
+Box-shadow: 0 0 40px rgba(0, 229, 255, 0.3); 
+} 
+/* SECTIONS */ 
+.section { 
+Max-width: 1200px; 
+Margin: auto; 
+Padding: 100px 25px; 
+} 
+.section-title { 
+Text-align: center; 
+Margin-bottom: 60px; 
+} 
+.section-title p { 
+Color: #00e5ff; 
+Letter-spacing: 3px; 
+Font-weight: bold; 
+} 
+.section-title h2 { 
+Font-size: 42px; 
+Margin-top: 8px; 
+} 
+.section-title span { 
+Color: #00e5ff; 
+} 
+/* ABOUT */ 
+.about-content { 
+Display: grid; 
+Grid-template-columns: 0.8fr 1.2fr; 
+Gap: 60px; 
+Align-items: center; 
+} 
+.about-image img { 
+Width: 100%; 
+Max-height: 500px; 
+Object-fit: cover; 
+Border-radius: 15px; 
+} 
+.about-text h3 { 
+Font-size: 30px; 
+Margin-bottom: 20px; 
+} 
+.about-text p { 
+Color: #aaa; 
+Margin-bottom: 18px; 
+} 
+.signature { 
+Margin-top: 30px; 
+Padding-left: 20px; 
+Border-left: 3px solid #00e5ff; 
+} 
+/* SERVICES */ 
+.services-section { 
+Max-width: 100%; 
+Background: #0d0d0d; 
+} 
+.services-grid { 
+Max-width: 1150px; 
+Margin: auto; 
+Display: grid; 
+Grid-template-columns: repeat(4, 1fr); 
+Gap: 20px; 
+} 
+.service-card { 
+Padding: 35px 25px; 
+Background: #151515; 
+Border: 1px solid #222; 
+Border-radius: 12px; 
+Transition: 0.3s; 
+} 
+.service-card:hover { 
+Transform: translateY(-8px); 
+Border-color: #00e5ff; 
+} 
+.icon { 
+Font-size: 40px; 
+Margin-bottom: 20px; 
+} 
+.service-card h3 { 
+Margin-bottom: 10px; 
+} 
+.service-card p { 
+Color: #999; 
+} 
+/* PORTFOLIO */ 
+.portfolio-grid { 
+Display: grid; 
+Grid-template-columns: repeat(3, 1fr); 
+Gap: 25px; 
+} 
+.portfolio-item { 
+Position: relative; 
+Overflow: hidden; 
+Border-radius: 12px; 
+Background: #151515; 
+} 
+.portfolio-item img { 
+Width: 100%; 
+Height: 300px; 
+Object-fit: cover; 
+Display: block; 
+Transition: 0.5s; 
+} 
+.portfolio-item:hover img { 
+Transform: scale(1.08); 
+} 
+.portfolio-info { 
+Padding: 20px; 
+Background: #151515; 
+} 
+.portfolio-info h3 { 
+Color: white; 
+} 
+.portfolio-info p { 
+Color: #999; 
+} 
+/* CONTACT */ 
+.contact-section { 
+Text-align: center; 
+} 
+.contact-description { 
+Max-width: 600px; 
+Margin: 0 auto 40px; 
+Color: #aaa; 
+Font-size: 18px; 
+} 
+.contact-grid { 
+Display: grid; 
+Grid-template-columns: repeat(3, 1fr); 
+Gap: 20px; 
+} 
+.contact-card { 
+Text-decoration: none; 
+Color: white; 
+Background: #151515; 
+Padding: 35px 20px; 
+Border-radius: 12px; 
+Border: 1px solid #222; 
+Transition: 0.3s; 
+} 
+.contact-card:hover { 
+Transform: translateY(-6px); 
+Border-color: #00e5ff; 
+} 
+.contact-icon { 
+Font-size: 40px; 
+Margin-bottom: 15px; 
+} 
+.contact-card p { 
+Color: #999; 
+} 
+/* FOOTER */ 
+Footer { 
+Text-align: center; 
+Padding: 50px 20px; 
+Background: #050505; 
+Border-top: 1px solid #222; 
+} 
+.footer-logo { 
+Font-size: 24px; 
+Font-weight: bold; 
+Letter-spacing: 2px; 
+} 
+Footer p { 
+Color: #888; 
+Margin-top: 10px; 
+} 
+.copyright { 
+Font-size: 14px; 
+} 
+/* MOBILE */ 
+@media (max-width: 900px) { 
+.services-grid { 
+Grid-template-columns: repeat(2, 1fr); 
+    } 
+ 
+    .portfolio-grid { 
+        Grid-template-columns: repeat(2, 1fr); 
+    } 
+ 
+    .about-content { 
+        Grid-template-columns: 1fr; 
+    } 
+ 
+    .profile-container { 
+        Width: 280px; 
+        Height: 280px; 
+    } 
+ 
+} 
+ 
+ 
+@media (max-width: 700px) { 
+ 
+    .menu-btn { 
+        Display: block; 
+    } 
+ 
+    .navbar ul { 
+        Display: none; 
+ 
+        Position: absolute; 
+        Top: 70px; 
+        Left: 0; 
+        Width: 100%; 
+ 
+        Background: #080808; 
+ 
+        Flex-direction: column; 
+        Text-align: center; 
+ 
+        Padding: 25px; 
+    } 
+ 
+    .navbar ul.active { 
+        Display: flex; 
+    } 
+ 
+    .hero { 
+        Flex-direction: column-reverse; 
+        Text-align: center; 
+    } 
+ 
+    .hero-buttons { 
+        Justify-content: center; 
+    } 
+ 
+    .profile-container { 
+        Width: 230px; 
+        Height: 230px; 
+    } 
+ 
+    .services-grid, 
+    .portfolio-grid, 
+    .contact-grid { 
+        Grid-template-columns: 1fr; 
+    } 
+ 
+    .section-title h2 { 
+        Font-size: 34px; 
+    } 
+ 
+} 
